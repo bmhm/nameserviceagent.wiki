@@ -1,0 +1,1 @@
+Implementation which queries google’s DNS server ([https://dns.google/dns-query](https://dns.google/dns-query)) via https.
