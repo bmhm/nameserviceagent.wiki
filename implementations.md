@@ -8,5 +8,5 @@ The following name resolving implementations are being shipped with the agent:
 * [RandomNameService](RandomNameService)
   Uses the default mechanism from java, which is usually using system’s DNS service.
   Returns a random IP from the IPs returned by your system’s DNS response
-*[ DnsOverHttpsNameService]( DnsOverHttpsNameService)
+* [DnsOverHttpsNameService]( DnsOverHttpsNameService)
   Tries to query a given IP for DNS-over-HTTPS.
